@@ -16,10 +16,6 @@ body{background-color: #D6E1FF;
     position: relative;
     
 }
-.card:hover{
-    border: 2px solid blue;
-    border-radius: 0px;
-}
 .foto{
 margin-bottom: 45px;
 }
@@ -104,6 +100,13 @@ position: absolute;
 top: 40%;
 left: 80%;
 }
+
+.change:hover{
+ color: #766CF1;
+ text-decoration: none;
+ cursor:pointer;
+}
+
 .bluebox{
 width: 354px;
 height: 50px;
@@ -135,4 +138,15 @@ word-spacing: 1px;
 color:#717FA6;
 text-align: center;
 margin-bottom: 48px;
+}
+
+.cancel:hover{
+ color: #1F2E55;
+ cursor:pointer;
+}
+
+
+.bluebox:hover{
+background-color: #766CF1;
+cursor:pointer;
 }
